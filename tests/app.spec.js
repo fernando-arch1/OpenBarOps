@@ -14,7 +14,7 @@ test('dashboard and inventory CRUD work', async ({ page }) => {
   await page.locator('#item-unit').selectOption('ml');
   await page.locator('#item-qty').fill('1000');
   await page.locator('#item-min').fill('100');
-  await page.locator('#item-cost').fill('20');
+  await page.locator('#item-cost').fill('0.02');
   await page.getByRole('button', { name: 'Save item' }).click();
   await expect(page.getByText('Playwright Test Vodka')).toBeVisible();
   await page.reload();
