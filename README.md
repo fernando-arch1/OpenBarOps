@@ -9,13 +9,13 @@ Open-source inventory and beverage cost management for bars and restaurants.
 - Supplier directory
 - Cocktail recipe builder and ingredient costing
 - Pour-cost and gross-margin calculations
-- CSV exports and local backup
+- Inventory CSV export and full JSON backup/restore
 - Responsive interface with demo data
 
 ## Run
 No dependencies required. Clone the repository and open `index.html` in a modern browser. Alternatively run `python -m http.server 8000` and visit http://localhost:8000.
 
-## Data notice
+## Recipe unit handling\nRecipe ingredient amounts must use the same unit configured for the inventory item. OpenBarOps does not automatically convert bottles to millilitres, kilograms to grams, or package sizes. For accurate costing, use matching units and enter cost per that unit.\n\n## Data notice
 Data stays in the current browser profile. Clearing browser storage can delete records. Export backups regularly. Do not store passwords, payment data, or sensitive customer information.
 
 ## Roadmap
@@ -23,7 +23,7 @@ Data stays in the current browser profile. Clearing browser storage can delete r
 - [ ] Authentication and team workspaces
 - [ ] Stock movement history and purchase orders
 - [ ] Unit conversions and configurable currencies
-- [ ] Automated tests and CI
+- [ ] Automated browser tests and CI
 - [ ] English, Portuguese and Spanish localization
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under MIT.
