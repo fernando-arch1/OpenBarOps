@@ -1,0 +1,12 @@
+{
+  "name": "openbarops",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Open-source bar inventory and recipe costing MVP",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
